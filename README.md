@@ -73,13 +73,20 @@ Basel, and Das Viertel (the club formerly known as Hinterhof — it was
 rebranded in 2017, so only the current name is seeded), each with a
 demo event dated relative to whenever the seed runs.
 
-It also includes ~30 real events (and the ~19 additional venues they're
-at) pulled from [denkmal.org](https://denkmal.org/en/basel), a
-non-commercial, locals-run Basel event calendar — these are dated to
-their actual listed date/time rather than relative to the seed run,
-since they're real events rather than demo placeholders. denkmal.org
-has no public API, so this was a one-time manual pull rather than an
-automated import; re-running the seed action won't refresh them.
+It also includes real events (and the venues they're at) pulled from
+[denkmal.org](https://denkmal.org/en/basel), a non-commercial,
+locals-run Basel event calendar — these are dated to their actual
+listed date/time rather than relative to the seed run, since they're
+real events rather than demo placeholders. denkmal.org has no public
+API, so this was a manual pull (most recently 2026-09-14, covering the
+15th–19th) rather than an automated import — clicking "Seed sample
+venues & events" again won't fetch anything new from denkmal.org, it'll
+just report 0 new events once everything currently in `seedData.ts` has
+been added. And because these are real, calendar-dated events (not
+relative demo ones), they'll naturally age out of the "upcoming events"
+view a few days after each pull — that's expected, not a bug; the fix
+is another manual refresh (or, longer-term, the submission form / admin
+adding events directly).
 
 There's no scraper against Instagram, Facebook, or Resident Advisor —
 that's fragile and ToS-risky. The submission form is the intended
