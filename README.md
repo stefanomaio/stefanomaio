@@ -78,8 +78,8 @@ It also includes real events (and the venues they're at) pulled from
 locals-run Basel event calendar — these are dated to their actual
 listed date/time rather than relative to the seed run, since they're
 real events rather than demo placeholders. denkmal.org has no public
-API, so this was a manual pull (most recently 2026-09-14, covering the
-15th–19th) rather than an automated import — clicking "Seed sample
+API, so this was a manual pull (most recently 2026-12-11, covering that
+day through the 17th) rather than an automated import — clicking "Seed sample
 venues & events" again won't fetch anything new from denkmal.org, it'll
 just report 0 new events once everything currently in `seedData.ts` has
 been added. And because these are real, calendar-dated events (not
